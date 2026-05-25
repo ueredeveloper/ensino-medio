@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "PowerShell(Get-ChildItem \"c:\\\\workspace\\\\ensino-medio\" -ErrorAction SilentlyContinue; if \\(-not \\(Test-Path \"c:\\\\workspace\\\\ensino-medio\"\\)\\) { Write-Output \"Diretório não existe\" })",
+      "PowerShell(Get-ChildItem \"c:\\\\workspace\\\\ensino-medio\" -Recurse | Where-Object { $_.Extension -eq \".md\" } | ForEach-Object { Write-Output \"$\\($_.FullName\\) - $\\([math]::Round\\($_.Length/1024,1\\)\\) KB\" })"
+    ]
+  }
+}
